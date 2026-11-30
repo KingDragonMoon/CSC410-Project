@@ -1,0 +1,31 @@
+Input                               Result       Reason      
+--------------------------------------------------------------------------------
+(p -> p)                            Succeeded    proved      
+(G(p) -> p)                         Succeeded    proved      
+(p -> F(p))                         Failed       no proof found within bounds
+(X(p) -> F(p))                      Failed       no proof found within bounds
+(G(p) -> F(p))                      Failed       no proof found within bounds
+(G(p) -> X(p))                      Succeeded    proved      
+(G(p) <-> G(G(p)))                  Succeeded    proved      
+(F(p) <-> F(F(p)))                  Failed       no proof found within bounds
+(F((p & q)) <-> ¬(G(¬((p & q)))))   Succeeded    proved      
+(p v (G(q) -> q))                   Succeeded    proved      
+(p -> (G(q) -> q))                  Succeeded    proved      
+((G(p) & ¬(p)) -> q)                Succeeded    proved      
+(G(p) <-> (G(p) & p))               Succeeded    proved      
+(X((p & q)) -> X(p))                Succeeded    proved      
+(G((p -> q)) -> (F(p) -> F(q)))     Failed       no proof found within bounds
+G(G(((G((p & (q & r))) -> 
+(G(p) & G(q))) & (X((p & (q & r)))
+ -> X(p)))))                        Succeeded    proved      
+(¬(G(p)) <-> F(¬(p)))               Failed       no proof found within bounds
+(X(¬(p)) <-> ¬(X(p)))               Succeeded    proved      
+(¬(X(p)) <-> X(¬(p)))               Succeeded    proved      
+(G(F(p)) -> F(p))                   Succeeded    proved      
+(G(F(p)) -> G(F((p v q))))          Failed       no proof found within bounds
+(F(G(p)) -> G(F(p)))                Failed       no proof found within bounds
+(G((p & q)) -> (G(p) & G(q)))       Succeeded    proved      
+((G(p) & G(q)) -> G((p & q)))       Failed       no proof found within bounds
+(F((p & q)) <-> (F(p) & F(q)))      Failed       no proof found within bounds
+(X(p) -> p)                         Failed       no proof found within bounds
+(p -> X(p))                         Failed       no proof found within bounds

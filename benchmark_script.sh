@@ -1,0 +1,1 @@
+uv run examples/benchmarks.py
