@@ -15,9 +15,7 @@ Input                               Result       Reason
 (G(p) <-> (G(p) & p))               Succeeded    proved      
 (X((p & q)) -> X(p))                Succeeded    proved      
 (G((p -> q)) -> (F(p) -> F(q)))     Failed       no proof found within bounds
-G(G(((G((p & (q & r))) -> 
-(G(p) & G(q))) & (X((p & (q & r)))
- -> X(p)))))                        Succeeded    proved      
+G(G(((G((p & (q & r))) -> (G(p) & G(q))) & (X((p & (q & r))) -> X(p))))) Succeeded    proved      
 (¬(G(p)) <-> F(¬(p)))               Failed       no proof found within bounds
 (X(¬(p)) <-> ¬(X(p)))               Succeeded    proved      
 (¬(X(p)) <-> X(¬(p)))               Succeeded    proved      

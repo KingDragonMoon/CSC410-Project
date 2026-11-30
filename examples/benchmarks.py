@@ -120,6 +120,7 @@ def main():
         print("Derivations:\n", file=f)
         for success in derivations:
             print(f"{"Derivation of " + to_infix(parse(str(success[1]))):<70} {"References":<12} {"Rule":<12}", file=f)
+            print("-" * 90, file=f)
             for line in success[0]:
                 readable_formula = to_infix(parse(str(line.formula)))
                 print(f"{readable_formula:<70} {str(line.refs):<12} {line.rule:<12}", file=f)
