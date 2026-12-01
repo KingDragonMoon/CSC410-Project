@@ -21,7 +21,7 @@ The tool accepts the following:
 | Implies | `->` |
 | Iff | `<->` |
 | WeakUntil | `U` |
-Atomics should be lowercase letters, as to not cause confusion with operators.
+Atomics should be lowercase letters, as to not cause confusion with operators. To return to the terminal, enter 'stop'.
 
 Example inputs:
 ```python
