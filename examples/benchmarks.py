@@ -95,10 +95,13 @@ def main():
         Implies(Eventually(Always(first_atom)), Always(Eventually(first_atom))),
         Implies(Always(And(first_atom, second_atom)), And(Always(first_atom), Always(second_atom))),
         Implies(And(Always(first_atom), Always(second_atom)), Always(And(first_atom, second_atom))),
+        Implies(Eventually(And(first_atom, second_atom)), And(Eventually(first_atom), Eventually(second_atom))),
         # Invalids
-        Iff(Eventually(And(first_atom, second_atom)), And(Eventually(first_atom), Eventually(second_atom))),
+        Implies(And(Eventually(first_atom), Eventually(second_atom)), Eventually(And(first_atom, second_atom))),
         Implies(Next(first_atom), first_atom),
         Implies(first_atom, Next(first_atom)),
+        Implies(Eventually(first_atom), Always(second_atom)),
+        Or(Always(first_atom), Always(Not(second_atom)))
     ]
     results = []
     derivations = []

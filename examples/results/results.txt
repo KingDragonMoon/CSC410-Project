@@ -24,6 +24,9 @@ G(G(((G((p & (q & r))) -> (G(p) & G(q))) & (X((p & (q & r))) -> X(p))))) Succeed
 (F(G(p)) -> G(F(p)))                Failed       no proof found within bounds
 (G((p & q)) -> (G(p) & G(q)))       Succeeded    proved      
 ((G(p) & G(q)) -> G((p & q)))       Failed       no proof found within bounds
-(F((p & q)) <-> (F(p) & F(q)))      Failed       no proof found within bounds
+(F((p & q)) -> (F(p) & F(q)))       Failed       no proof found within bounds
+((F(p) & F(q)) -> F((p & q)))       Failed       no proof found within bounds
 (X(p) -> p)                         Failed       no proof found within bounds
 (p -> X(p))                         Failed       no proof found within bounds
+(F(p) -> G(q))                      Failed       no proof found within bounds
+(G(p) v G(¬(q)))                    Failed       no proof found within bounds
