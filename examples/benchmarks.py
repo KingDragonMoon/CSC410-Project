@@ -52,7 +52,6 @@ def assert_verified(goal, result, limits=SearchLimits()):
         for line in result.proof
     )
 
-
 def test_axiom_leaves_are_closed_without_a_propositional_check():
     # goal = instantiate_axiom("A1", And(Atom("a"), Atom("b")))
     goal = Implies(Atom("p"), Eventually(Atom("p")))
